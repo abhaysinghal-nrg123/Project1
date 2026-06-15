@@ -1,1 +1,3 @@
 command: ['streamlit','run', 'Sports_Apps_Streamlit.py']
+
+# command: ['python','-m','streamlit','run', 'Sports_Apps_Streamlit.py']
